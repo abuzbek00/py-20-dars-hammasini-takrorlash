@@ -1,0 +1,1 @@
+# py-20-dars-hammasini-takrorlash
